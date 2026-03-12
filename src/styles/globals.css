@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+/* ── Fonts ── */
+[dir="rtl"] { font-family: 'Cairo', 'Tajawal', sans-serif; }
+[dir="ltr"] { font-family: 'Playfair Display', serif; }
+
+/* ── Brand Variables ── */
+:root {
+  --gold:       #C8973A;
+  --gold-light: #e6b95e;
+  --gold-dark:  #a07828;
+  --black:      #1a1a1a;
+  --dark:       #111111;
+  --gray:       #2d2d2d;
+  --light:      #f8f5f0;
+  --white:      #ffffff;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar       { width: 6px; }
+::-webkit-scrollbar-track { background: var(--black); }
+::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 3px; }
+
+/* ── Gold Gradient ── */
+.gold-gradient {
+  background: linear-gradient(135deg, #C8973A 0%, #e6b95e 50%, #a07828 100%);
+}
+
+.gold-text {
+  background: linear-gradient(135deg, #C8973A, #e6b95e);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ── Smooth Transitions ── */
+* { transition: color 0.2s, background-color 0.2s, border-color 0.2s, box-shadow 0.2s; }
+
+/* ── Section Padding ── */
+.section { padding: 5rem 1rem; }
